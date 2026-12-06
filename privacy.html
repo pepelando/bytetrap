@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Byte-Trap Protocol</title>
+<meta name="description" content="Privacy policy of Byte-Trap Protocol, the anti-theft alarm for Android. Your data stays on your phone: no ads, no trackers, no developer servers.">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<!-- Byte-Trap Protocol privacy policy. Self-contained: no cookies, no scripts from elsewhere, no fonts or images from other sites. -->
+<style>
+:root{
+  --bg:#0a0a0a; --surface:#111412; --surface2:#161b18; --border:#25302a; --border2:#33423a;
+  --accent:#00ff88; --accent2:#22e3cf; --text:#d5ded8; --muted:#8e9b93; --amber:#ffb020;
+  --mono:ui-monospace,"Cascadia Mono","SF Mono","Roboto Mono",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{
+  margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);
+  background-image:
+    radial-gradient(1200px 520px at 50% -180px,rgba(0,255,136,.13),transparent 70%),
+    linear-gradient(rgba(0,255,136,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,255,136,.035) 1px,transparent 1px);
+  background-size:auto,32px 32px,32px 32px;background-attachment:fixed,scroll,scroll;
+}
+a{color:var(--accent2);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#000;padding:8px 14px;border-radius:8px;z-index:20}
+.skip:focus{left:12px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+header.top::after{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,var(--accent) 30%,var(--accent2) 70%,transparent);opacity:.55}
+.bar{max-width:1040px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text);min-width:0}
+.brand img{width:36px;height:36px;border-radius:9px;box-shadow:0 0 0 1px var(--border2),0 0 18px rgba(0,255,136,.18)}
+.brand span{font:700 13px/1.2 var(--mono);letter-spacing:.18em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.langs{margin-left:auto;display:flex;border:1px solid var(--border2);border-radius:999px;padding:3px;background:var(--surface)}
+.langs a{font:700 12px/1 var(--mono);letter-spacing:.08em;color:var(--muted);text-decoration:none;padding:8px 11px;border-radius:999px}
+.langs a[aria-current="true"]{background:var(--accent);color:#03130b;box-shadow:0 0 14px rgba(0,255,136,.35)}
+.langs a:not([aria-current="true"]):hover{color:var(--text)}
+
+main{max-width:1040px;margin:0 auto;padding:0 20px 40px}
+@media (max-width:440px){.bar{gap:10px;padding:10px 14px}.brand{gap:8px}.brand img{width:30px;height:30px}.brand span{font-size:11.5px;letter-spacing:.08em}.langs a{padding:7px 8px}}
+article{padding-top:8px;scroll-margin-top:72px}
+.js article[hidden]{display:none}
+
+/* hero */
+.hero{padding:46px 0 22px}
+.tag{font:700 12px/1 var(--mono);letter-spacing:.22em;color:var(--accent);text-transform:uppercase}
+.tag::before{content:"// "}
+h1{margin:14px 0 14px;font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.05;letter-spacing:-.02em;
+   background:linear-gradient(92deg,#eafff4 0%,var(--accent) 45%,var(--accent2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.13rem;color:#c3cec7;max-width:760px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font:600 12.5px/1 var(--mono);color:var(--muted);border:1px solid var(--border2);background:var(--surface);border-radius:999px;padding:8px 12px}
+.chip b{color:var(--text);font-weight:700}
+
+/* at a glance */
+.glance{margin:28px 0 8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.card{position:relative;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--border);border-radius:var(--r);padding:18px 18px 16px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--border2);transform:translateY(-1px)}
+.card .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:rgba(0,255,136,.08);border:1px solid rgba(0,255,136,.22);margin-bottom:12px}
+.card svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:0 0 6px;font-size:1.02rem;color:#effff6}
+.card p{margin:0;color:#b9c5be;font-size:.95rem}
+
+/* contents */
+.toc{margin:30px 0 10px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px}
+.toc h2{margin:0 0 10px;font:700 12px/1 var(--mono);letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.toc ol{list-style:none;margin:0;padding:0;columns:2 260px;column-gap:28px}
+.toc li{break-inside:avoid;padding:4px 0}
+.toc a{color:var(--text);text-decoration:none}
+.toc a:hover{color:var(--accent)}
+.toc .n{font:700 12px var(--mono);color:var(--accent);margin-right:8px}
+
+/* sections */
+section.s{margin-top:22px;background:rgba(17,20,18,.78);border:1px solid var(--border);border-radius:var(--r);padding:22px 22px 18px;scroll-margin-top:80px;position:relative;overflow:hidden}
+section.s::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(var(--accent),var(--accent2))}
+h2.h{margin:0 0 12px;font-size:1.32rem;line-height:1.25;color:#f1fff7}
+h2.h .n{font:700 13px var(--mono);color:var(--accent);letter-spacing:.06em;margin-right:10px;vertical-align:2px}
+h3.sub{margin:22px 0 6px;font-size:1.05rem;color:#e9fbf1}
+h3.sub .n{font:700 12px var(--mono);color:var(--accent2);margin-right:8px}
+section.s p{margin:8px 0}
+section.s ul{margin:8px 0;padding-left:20px}
+section.s li{margin:5px 0}
+section.s li::marker{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px}
+.item{background:var(--surface2);border:1px solid var(--border);border-radius:11px;padding:13px 14px}
+.item h4{margin:0 0 4px;font:700 12.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.item p{margin:0;font-size:.95rem;color:#c3cec7}
+.perm{margin-top:12px;border:1px solid var(--border);border-radius:11px;overflow:hidden}
+.perm div{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:14px;padding:11px 14px;border-top:1px solid var(--border)}
+.perm div:first-child{border-top:0}
+.perm div:nth-child(odd){background:rgba(22,27,24,.7)}
+.perm b{font:700 13px/1.45 var(--mono);color:#eafff3}
+.perm span{color:#c3cec7;font-size:.95rem}
+@media (max-width:620px){.perm div{grid-template-columns:1fr;gap:3px}}
+.note,.warn{margin:14px 0 4px;border-radius:11px;padding:13px 15px 13px 46px;position:relative;font-size:.96rem}
+.note{background:rgba(0,255,136,.06);border:1px solid rgba(0,255,136,.28)}
+.warn{background:rgba(255,176,32,.07);border:1px solid rgba(255,176,32,.38)}
+.note::before,.warn::before{position:absolute;left:15px;top:12px;font:800 15px var(--mono)}
+.note::before{content:"✓";color:var(--accent)}
+.warn::before{content:"!";color:var(--amber);border:1.6px solid var(--amber);border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:12px;top:13px}
+.never{list-style:none!important;padding-left:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
+.never li{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:10px 12px 10px 38px;position:relative;margin:0!important}
+.never li::before{content:"✕";position:absolute;left:13px;top:10px;color:#ff5c6c;font:800 14px var(--mono)}
+code{font:600 .88em var(--mono);color:#eafff3;background:#1d2420;border:1px solid var(--border);border-radius:6px;padding:1px 6px;word-break:break-word}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#03130b;text-decoration:none;font:700 14px var(--mono);letter-spacing:.04em;padding:11px 16px;border-radius:11px;box-shadow:0 0 22px rgba(0,255,136,.25)}
+.btn:hover{color:#03130b;filter:brightness(1.08)}
+.btn svg{width:18px;height:18px;stroke:#03130b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+footer{max-width:1040px;margin:0 auto;padding:26px 20px 60px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--border)}
+footer p{margin:6px 0}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--surface2);border:1px solid var(--border2);color:var(--accent);text-decoration:none;opacity:0;pointer-events:none;transition:opacity .25s}
+.totop.show{opacity:1;pointer-events:auto}
+.totop svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+@media print{
+  body{background:#fff;color:#000}
+  header.top,.totop,.toc,.langs{display:none}
+  section.s,.card,.item,.perm div,.never li{background:#fff!important;border-color:#bbb;color:#000}
+  h1,h2.h,.card h3,.item h4,.perm b{color:#000!important;-webkit-text-fill-color:#000}
+  .card p,.item p,.perm span,.lead{color:#222}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.3h2"/></symbol>
+  <symbol id="i-wall" viewBox="0 0 24 24"><path d="M3.5 12h10.5"/><path d="M10 7.5 14.5 12 10 16.5"/><path d="M19.5 4v16"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 20 20 4"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7 10 4.5h4L15.5 7"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 20 5.5v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4.5h6V7"/><path d="m6 7 1 13h10l1-13"/><path d="M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="./" aria-label="Byte-Trap Protocol"><img src="icon.svg" alt="" width="36" height="36"><span>BYTE-TRAP PROTOCOL</span></a>
+    <nav class="langs" aria-label="Language">
+      <a href="#en" data-l="en" hreflang="en" title="English">EN</a>
+      <a href="#es" data-l="es" hreflang="es" title="Español">ES</a>
+      <a href="#pt" data-l="pt" hreflang="pt-BR" title="Português (Brasil)">PT</a>
+      <a href="#fr" data-l="fr" hreflang="fr" title="Français">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+
+<!-- ============================================================ ENGLISH -->
+<article id="en" lang="en">
+  <div class="hero">
+    <div class="tag">Privacy policy</div>
+    <h1>Your phone. Your data.</h1>
+    <p class="lead">Byte-Trap Protocol is an anti-theft alarm for Android, made by one independent developer. This policy explains in plain words what the app does with your information. The short version: it stays on your phone.</p>
+    <div class="chips">
+      <span class="chip">Last updated <b>6 December 2026</b></span>
+      <span class="chip">App <b>Byte-Trap Protocol</b></span>
+      <span class="chip">Developer <b>Pepe Lando</b></span>
+    </div>
+  </div>
+
+  <div class="glance">
+    <div class="card"><div class="ic"><svg><use href="#i-phone"/></svg></div><h3>Your phone, not my servers</h3><p>I run no servers and the app has no account system. Nothing the app records ever reaches me.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-wall"/></svg></div><h3>Nothing leaves unless you say so</h3><p>Data only leaves your phone through features you switch on: uploads to your own Google Drive and SMS alerts to a contact you choose.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-eyeoff"/></svg></div><h3>No ads. No trackers. Ever.</h3><p>No advertising, no analytics, no tracking code. Your data is never sold, rented or shared.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-cam"/></svg></div><h3>Sensors serve protection only</h3><p>Camera, microphone and location are used only to catch a thief or alert you, never to profile you.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Protection is free</h3><p>Every protection feature is free. Optional tips are handled entirely by Google Play; I never see your card.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-trash"/></svg></div><h3>You stay in control</h3><p>Delete one incident, everything, or your voice data whenever you like. Uninstalling removes it all from the phone.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#en-1"><span class="n">01</span>Who is responsible</a></li>
+      <li><a href="#en-2"><span class="n">02</span>On-device by design</a></li>
+      <li><a href="#en-3"><span class="n">03</span>What the app handles on your phone</a></li>
+      <li><a href="#en-4"><span class="n">04</span>When data leaves your phone</a></li>
+      <li><a href="#en-5"><span class="n">05</span>Camera, microphone and location</a></li>
+      <li><a href="#en-6"><span class="n">06</span>Permissions and why</a></li>
+      <li><a href="#en-7"><span class="n">07</span>What the app never does</a></li>
+      <li><a href="#en-8"><span class="n">08</span>How long data is kept</a></li>
+      <li><a href="#en-9"><span class="n">09</span>Security</a></li>
+      <li><a href="#en-10"><span class="n">10</span>Your rights and choices</a></li>
+      <li><a href="#en-11"><span class="n">11</span>Children</a></li>
+      <li><a href="#en-12"><span class="n">12</span>International transfers</a></li>
+      <li><a href="#en-13"><span class="n">13</span>Google API Services disclosure</a></li>
+      <li><a href="#en-14"><span class="n">14</span>Changes to this policy</a></li>
+      <li><a href="#en-15"><span class="n">15</span>Contact</a></li>
+    </ol>
+  </nav>
+
+  <section class="s" id="en-1">
+    <h2 class="h"><span class="n">01 //</span>Who is responsible</h2>
+    <p>Byte-Trap Protocol (“the app”) is developed and published by <b>Pepe Lando</b>, an independent developer (“I”, “me”). I am responsible for this policy. For any question about it or about your data, write to <a href="mailto:pepe.lando01@gmail.com">pepe.lando01@gmail.com</a>.</p>
+    <p>This policy covers the Android app Byte-Trap Protocol (package <code>com.pepelando.bytetrap</code>) distributed through Google Play, in every edition, including editions without the SMS feature. It also explains how the Google services the app relies on fit in.</p>
+  </section>
+
+  <section class="s" id="en-2">
+    <h2 class="h"><span class="n">02 //</span>On-device by design</h2>
+    <p>The app works on your phone. Motion detection, evidence capture, the incident log and Voice Guard’s listening all happen locally. I don’t operate any server, database or analytics service, so there is no copy of your information anywhere on my side.</p>
+    <p>Information only leaves your phone in the situations listed in section 04, and each one is your choice.</p>
+    <div class="note">Protection is never for sale. Every protection feature is free and complete. Optional tips only unlock visual themes and never change how well your phone is protected.</div>
+  </section>
+
+  <section class="s" id="en-3">
+    <h2 class="h"><span class="n">03 //</span>What the app handles on your phone</h2>
+    <p>Depending on the features you turn on, the app may create or use the following information. It is kept in the app’s private storage, which other apps can’t read.</p>
+    <div class="grid">
+      <div class="item"><h4>Motion and device state</h4><p>Accelerometer and gyroscope readings while the trap is armed, and charger, airplane-mode and blocked-microphone events if you enable tamper triggers. Analysed in memory to detect a theft; raw readings are not stored.</p></div>
+      <div class="item"><h4>Photos</h4><p>Taken silently: a burst of 3 to 5 at each alarm; one per wrong password from the second wrong try on the app’s disarm and alarm screens; one when the decoy password is used and then one every 10 minutes during decoy tracking. They show whoever is in front of the camera.</p></div>
+      <div class="item"><h4>Location</h4><p>Your GPS position at alarms, from the third wrong password, during decoy tracking and for the emergency SMS. Saved with the incident it belongs to.</p></div>
+      <div class="item"><h4>Audio evidence</h4><p>Only if you switch it on: a 15-second clip at an alarm and, after a voice panic, the 5 seconds before the trigger.</p></div>
+      <div class="item"><h4>Voice Guard setup</h4><p>Your 10 recorded samples of your secret phrase and what Voice Guard learned from them, encrypted with a key that never leaves the phone. Your phrase is never stored as text.</p></div>
+      <div class="item"><h4>Incident records</h4><p>Time, cause (motion, tamper, voice panic, wrong password, decoy), motion score, profile used, number of wrong tries, voice score, your false-alarm mark, location and links to the photos and audio.</p></div>
+      <div class="item"><h4>Passwords and unlocking</h4><p>Your master and decoy passwords, stored only as one-way bcrypt hashes, plus the wrong-try counter. Fingerprint checks are done by Android: the app only learns whether the check succeeded and never receives fingerprint data.</p></div>
+      <div class="item"><h4>Settings</h4><p>Your preferences and schedules, your emergency contact’s phone number and, if you connect Drive, the email address of the connected Google account (to show which account is linked).</p></div>
+      <div class="item"><h4>Supporter data</h4><p>Your chosen theme, the total of your tips, your Clearance Road rank, the number of tips, and Google Play purchase identifiers so that each tip is counted only once.</p></div>
+    </div>
+  </section>
+
+  <section class="s" id="en-4">
+    <h2 class="h"><span class="n">04 //</span>When data leaves your phone</h2>
+    <p>Only in the situations below. None of them sends anything to me.</p>
+
+    <h3 class="sub"><span class="n">4.1</span>Google Drive evidence upload (optional)</h3>
+    <p>If you connect Google Drive in Settings, the app uploads the photos, audio clips and a small incident report of each incident to a folder named <b>“Byte-Trap Protocol Evidence”</b> in <b>your own</b> Google Drive, so the evidence survives even if the phone is taken. The report contains the time, the cause, the GPS position, the motion score, the profile name, the number of wrong tries, whether the decoy was used, your phone’s manufacturer and model and, for a voice panic, the voice score and mode.</p>
+    <p>The app asks Google for three permissions: <code>drive.file</code>, which only lets it see and manage the files it created itself (not the rest of your Drive), and <code>openid</code> + <code>email</code>, only to show which account is connected. The sign-in tokens are stored encrypted on your phone. I never receive them and I have no access to your Drive. You can disconnect at any time in Settings, which revokes the app’s access; files already uploaded stay in your Drive until you delete them. Your Drive is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h3 class="sub"><span class="n">4.2</span>Emergency SMS (optional; not in every edition)</h3>
+    <p>If you add an emergency contact, the app texts that number from your own SIM when an alarm fires: the time, your GPS coordinates and a Google Maps link, repeated every 3 minutes while the alarm lasts. During decoy tracking it sends the same kind of message silently every 3 minutes. A test message is sent only when you ask for one in Settings. Messages travel through your mobile carrier at your normal rates. SMS is not encrypted, so your carrier and the recipient can read them.</p>
+
+    <h3 class="sub"><span class="n">4.3</span>Tips through Google Play (optional)</h3>
+    <p>Tips are processed entirely by Google Play’s payment system. Google handles your payment details under its own terms and privacy policy; the app only receives a confirmation of the purchase. As the seller, I receive from Google limited transaction records such as an order number, the date, the product, the price and the country, but never your card or bank details.</p>
+
+    <h3 class="sub"><span class="n">4.4</span>Android backup</h3>
+    <p>If Android backup is on, Google backs up a small part of the app: your language, your theme, your Clearance Road progress (including purchase identifiers) and the tip jar sounds switch. Deliberately left out: passwords, settings, the emergency number, incidents, photos, audio, locations, the Drive sign-in and all voice data. Backups are handled by Google and can be turned off in your phone’s settings.</p>
+
+    <h3 class="sub"><span class="n">4.5</span>Location services</h3>
+    <p>To find your position, the app uses Android’s location services provided by Google Play services. How Google processes location data on your device depends on your device settings and the Google Privacy Policy.</p>
+
+    <h3 class="sub"><span class="n">4.6</span>Things you share yourself</h3>
+    <p>If you share an incident report from the incident log, open a map link, or email me for support, the information goes where you send it, through the app you choose.</p>
+
+    <h3 class="sub"><span class="n">4.7</span>Crash statistics</h3>
+    <p>The app contains no analytics or crash-reporting code. If you allowed Android to share usage and diagnostics data with Google, Google may give me anonymous crash and performance statistics through Google Play Console.</p>
+  </section>
+
+  <section class="s" id="en-5">
+    <h2 class="h"><span class="n">05 //</span>Camera, microphone and location</h2>
+    <p><b>Camera.</b> Used only to photograph whoever handles the phone during the events in section 03. Capture is silent. There is no video and no camera use while the trap simply sits armed.</p>
+    <p><b>Microphone.</b> Used for the optional audio evidence and for Voice Guard. Once you switch Voice Guard on, it keeps listening in the background, also when the app is closed or the screen is off, until you turn it off. A notification stays visible the whole time and Android shows its microphone indicator. The sound is analysed in memory on the phone and thrown away: nothing is recorded, stored or sent while it listens. Only if audio evidence is on are the 5 seconds before a trigger and a 15-second clip kept, as incident evidence.</p>
+    <p><b>Location.</b> Used only at the moments listed in section 03. It can be read while the screen is off, but only while the app runs an active protection task with its ongoing notification. The app does not ask for Android’s separate “allow all the time” location permission and does not track you in everyday use.</p>
+    <div class="warn"><b>Discreet by design.</b> Photos, audio and location are captured silently, and during decoy tracking the notification Android requires only says the trap is disarmed and is hidden from the lock screen. These features exist to recover a stolen phone. Use them only on a phone you own or are allowed to protect, follow the laws on recording people where you live, and let your emergency contact know they may receive alert messages.</div>
+  </section>
+
+  <section class="s" id="en-6">
+    <h2 class="h"><span class="n">06 //</span>Permissions and why</h2>
+    <p>You can refuse or remove any permission in Android settings. Only the features that need it stop working; the rest keeps working.</p>
+    <div class="perm">
+      <div><b>Camera</b><span>Photos of whoever handles the phone at alarms, wrong passwords and decoy use.</span></div>
+      <div><b>Location (precise and approximate)</b><span>Position in incidents, decoy tracking and emergency SMS.</span></div>
+      <div><b>Microphone</b><span>Optional audio evidence and Voice Guard’s on-device listening.</span></div>
+      <div><b>Send SMS</b><span>Emergency alerts to your chosen contact (only in editions with SMS). The app never reads your messages.</span></div>
+      <div><b>Notifications</b><span>Shows the protection status and alerts you.</span></div>
+      <div><b>Full-screen alerts</b><span>Shows the countdown and alarm over the lock screen.</span></div>
+      <div><b>Display over other apps</b><span>Brings the alarm screen to the front while you are in another app.</span></div>
+      <div><b>Alarms &amp; reminders</b><span>On-time timers for scheduled arming and the watchdog that keeps protection alive.</span></div>
+      <div><b>Ignore battery optimisation</b><span>Stops Android from silently ending protection overnight.</span></div>
+      <div><b>Do Not Disturb access</b><span>Lets the siren sound when Do Not Disturb would mute it.</span></div>
+      <div><b>Device admin</b><span>Only to lock the screen when the trap trips. It can’t read your data, change your PIN or wipe the phone.</span></div>
+      <div><b>Fingerprint / biometrics</b><span>Lets you disarm with your fingerprint. Android does the check; the app never sees fingerprint data.</span></div>
+      <div><b>Run at startup</b><span>Restores protection after the phone restarts.</span></div>
+      <div><b>Foreground services</b><span>Keeps the trap, Voice Guard and evidence capture running, always with a visible notification.</span></div>
+      <div><b>High-rate motion sensors</b><span>Precise motion detection.</span></div>
+      <div><b>Vibrate, keep awake</b><span>Alarm vibration and reliable timing.</span></div>
+      <div><b>Internet</b><span>Only for uploads to your Google Drive and for Google Play tips.</span></div>
+      <div><b>Google Play Billing</b><span>Optional tips, processed by Google Play.</span></div>
+    </div>
+  </section>
+
+  <section class="s" id="en-7">
+    <h2 class="h"><span class="n">07 //</span>What the app never does</h2>
+    <ul class="never">
+      <li>Show ads or use advertising IDs</li>
+      <li>Include analytics, telemetry or tracking SDKs</li>
+      <li>Sell, rent or share your personal data</li>
+      <li>Profile you or make automated decisions about you</li>
+      <li>Create an account with me or send data to my servers</li>
+      <li>Read your contacts, messages, call log, files or gallery</li>
+    </ul>
+  </section>
+
+  <section class="s" id="en-8">
+    <h2 class="h"><span class="n">08 //</span>How long data is kept</h2>
+    <p>On your phone, data stays until you delete it: one incident at a time or all at once in the incident log, your voice data in Voice Guard’s settings, or everything with “Wipe all data” in Settings. Uninstalling the app removes all of it from the phone.</p>
+    <p>Copies uploaded to your Drive stay until you delete them there. Text messages stay on your contact’s phone. Backups follow Google’s rules. Support emails are kept only as long as needed to help you.</p>
+  </section>
+
+  <section class="s" id="en-9">
+    <h2 class="h"><span class="n">09 //</span>Security</h2>
+    <ul>
+      <li>Everything is kept in the app’s private storage.</li>
+      <li>Passwords are stored only as bcrypt hashes; the wait grows after wrong tries.</li>
+      <li>Voice data and the Drive sign-in token are encrypted with keys held in the Android Keystore.</li>
+      <li>All network traffic goes to Google over encrypted HTTPS connections.</li>
+    </ul>
+    <p>No system is perfectly secure, but the app is built so that there is nothing on any server of mine to leak.</p>
+  </section>
+
+  <section class="s" id="en-10">
+    <h2 class="h"><span class="n">10 //</span>Your rights and choices</h2>
+    <p>You control your data directly in the app (sections 06 and 08). Because I don’t hold it, I can’t view, export or delete it for you, but you can at any time.</p>
+    <p>Depending on where you live (for example under the EU and UK GDPR, Brazil’s LGPD or California’s CCPA/CPRA), you have the right to access, correct, delete and port your personal data, to object to processing and to withdraw consent. These rights apply in full to anything I do hold, which in practice is only the emails you send me. I do not sell or share personal information as defined by the CCPA.</p>
+    <p>Processing on your phone happens at your request, to provide the features you turn on. Replying to your emails is based on my legitimate interest in giving support. You can also complain to your local data protection authority.</p>
+  </section>
+
+  <section class="s" id="en-11">
+    <h2 class="h"><span class="n">11 //</span>Children</h2>
+    <p>The app is meant for phone owners and is not directed to children under 13. I don’t knowingly collect personal data from children; since the app sends nothing to me, no such data reaches me.</p>
+  </section>
+
+  <section class="s" id="en-12">
+    <h2 class="h"><span class="n">12 //</span>International transfers</h2>
+    <p>I store nothing. Data you choose to send goes to Google (Drive, backup, Google Play) and to your mobile carrier, which may process it in other countries under their own safeguards.</p>
+  </section>
+
+  <section class="s" id="en-13">
+    <h2 class="h"><span class="n">13 //</span>Google API Services disclosure</h2>
+    <p>Byte-Trap Protocol’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Google user data is used only to upload your evidence to your own Drive and to show which account is connected. It is never used for advertising, never transferred to anyone else and never read by people.</p>
+  </section>
+
+  <section class="s" id="en-14">
+    <h2 class="h"><span class="n">14 //</span>Changes to this policy</h2>
+    <p>If this policy changes, the date at the top changes too. Important changes will also be mentioned in the app’s update notes on Google Play. Earlier versions remain visible in this page’s public history.</p>
+  </section>
+
+  <section class="s" id="en-15">
+    <h2 class="h"><span class="n">15 //</span>Contact</h2>
+    <p>Questions, requests or concerns about privacy? I read every message.</p>
+    <div class="contact"><a class="btn" href="mailto:pepe.lando01@gmail.com"><svg><use href="#i-mail"/></svg>pepe.lando01@gmail.com</a><span>Pepe Lando, developer of Byte-Trap Protocol</span></div>
+  </section>
+</article>
+
+<!-- ============================================================ ESPAÑOL -->
+<article id="es" lang="es">
+  <div class="hero">
+    <div class="tag">Política de privacidad</div>
+    <h1>Tu teléfono. Tus datos.</h1>
+    <p class="lead">Byte-Trap Protocol es una alarma antirrobo para Android creada por un desarrollador independiente. Esta política explica con palabras sencillas qué hace la app con tu información. En resumen: se queda en tu teléfono.</p>
+    <div class="chips">
+      <span class="chip">Última actualización <b>6 de diciembre de 2026</b></span>
+      <span class="chip">App <b>Byte-Trap Protocol</b></span>
+      <span class="chip">Desarrollador <b>Pepe Lando</b></span>
+    </div>
+  </div>
+
+  <div class="glance">
+    <div class="card"><div class="ic"><svg><use href="#i-phone"/></svg></div><h3>Tu teléfono, no mis servidores</h3><p>No tengo servidores y la app no tiene sistema de cuentas. Nada de lo que la app registra me llega nunca.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-wall"/></svg></div><h3>Nada sale si tú no quieres</h3><p>Los datos solo salen del teléfono con funciones que tú activas: subidas a tu propio Google Drive y alertas SMS a un contacto que eliges.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-eyeoff"/></svg></div><h3>Sin anuncios. Sin rastreadores. Nunca.</h3><p>Sin publicidad, sin analíticas, sin código de seguimiento. Tus datos nunca se venden, alquilan ni comparten.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-cam"/></svg></div><h3>Los sensores solo protegen</h3><p>La cámara, el micrófono y la ubicación se usan solo para atrapar a un ladrón o avisarte, nunca para perfilarte.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>La protección es gratis</h3><p>Todas las funciones de protección son gratis. Las propinas opcionales las gestiona Google Play por completo; nunca veo tu tarjeta.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-trash"/></svg></div><h3>Tú tienes el control</h3><p>Borra un incidente, todo, o tus datos de voz cuando quieras. Al desinstalar se elimina todo del teléfono.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Contenido">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#es-1"><span class="n">01</span>Responsable</a></li>
+      <li><a href="#es-2"><span class="n">02</span>Todo en el dispositivo</a></li>
+      <li><a href="#es-3"><span class="n">03</span>Qué maneja la app en tu teléfono</a></li>
+      <li><a href="#es-4"><span class="n">04</span>Cuándo salen datos del teléfono</a></li>
+      <li><a href="#es-5"><span class="n">05</span>Cámara, micrófono y ubicación</a></li>
+      <li><a href="#es-6"><span class="n">06</span>Permisos y para qué sirven</a></li>
+      <li><a href="#es-7"><span class="n">07</span>Lo que la app nunca hace</a></li>
+      <li><a href="#es-8"><span class="n">08</span>Cuánto tiempo se guardan los datos</a></li>
+      <li><a href="#es-9"><span class="n">09</span>Seguridad</a></li>
+      <li><a href="#es-10"><span class="n">10</span>Tus derechos y opciones</a></li>
+      <li><a href="#es-11"><span class="n">11</span>Menores</a></li>
+      <li><a href="#es-12"><span class="n">12</span>Transferencias internacionales</a></li>
+      <li><a href="#es-13"><span class="n">13</span>Declaración sobre las API de Google</a></li>
+      <li><a href="#es-14"><span class="n">14</span>Cambios en esta política</a></li>
+      <li><a href="#es-15"><span class="n">15</span>Contacto</a></li>
+    </ol>
+  </nav>
+
+  <section class="s" id="es-1">
+    <h2 class="h"><span class="n">01 //</span>Responsable</h2>
+    <p>Byte-Trap Protocol (“la app”) está desarrollada y publicada por <b>Pepe Lando</b>, desarrollador independiente (“yo”). Soy el responsable de esta política. Para cualquier pregunta sobre ella o sobre tus datos, escribe a <a href="mailto:pepe.lando01@gmail.com">pepe.lando01@gmail.com</a>.</p>
+    <p>Esta política cubre la app Byte-Trap Protocol para Android (paquete <code>com.pepelando.bytetrap</code>) distribuida en Google Play, en todas sus ediciones, incluidas las que no tienen la función SMS. También explica el papel de los servicios de Google en los que se apoya la app.</p>
+  </section>
+
+  <section class="s" id="es-2">
+    <h2 class="h"><span class="n">02 //</span>Todo en el dispositivo</h2>
+    <p>La app funciona en tu teléfono. La detección de movimiento, la captura de pruebas, el registro de incidentes y la escucha de Voice Guard ocurren en local. No opero ningún servidor, base de datos ni servicio de analíticas, así que no existe ninguna copia de tu información de mi lado.</p>
+    <p>La información solo sale de tu teléfono en las situaciones de la sección 04, y cada una depende de ti.</p>
+    <div class="note">La protección nunca está a la venta. Todas las funciones de protección son gratis y completas. Las propinas opcionales solo desbloquean temas visuales y nunca cambian lo bien que se protege tu teléfono.</div>
+  </section>
+
+  <section class="s" id="es-3">
+    <h2 class="h"><span class="n">03 //</span>Qué maneja la app en tu teléfono</h2>
+    <p>Según las funciones que actives, la app puede crear o usar la siguiente información. Se guarda en el almacenamiento privado de la app, que otras apps no pueden leer.</p>
+    <div class="grid">
+      <div class="item"><h4>Movimiento y estado del dispositivo</h4><p>Lecturas del acelerómetro y el giroscopio mientras la trampa está armada, y eventos de cargador, modo avión y micrófono bloqueado si activas los disparadores de sabotaje. Se analizan en memoria para detectar un robo; las lecturas en bruto no se guardan.</p></div>
+      <div class="item"><h4>Fotos</h4><p>Se toman en silencio: una ráfaga de 3 a 5 en cada alarma; una por contraseña incorrecta a partir del segundo intento en las pantallas de desarme y de alarma; una al usar la contraseña señuelo y después una cada 10 minutos durante el seguimiento señuelo. Muestran a quien esté frente a la cámara.</p></div>
+      <div class="item"><h4>Ubicación</h4><p>Tu posición GPS en las alarmas, a partir de la tercera contraseña incorrecta, durante el seguimiento señuelo y para el SMS de emergencia. Se guarda con el incidente correspondiente.</p></div>
+      <div class="item"><h4>Audio como prueba</h4><p>Solo si lo activas: un clip de 15 segundos en una alarma y, tras un pánico por voz, los 5 segundos anteriores al disparo.</p></div>
+      <div class="item"><h4>Configuración de Voice Guard</h4><p>Tus 10 muestras grabadas de tu frase secreta y lo que Voice Guard aprendió de ellas, cifrado con una clave que nunca sale del teléfono. Tu frase nunca se guarda como texto.</p></div>
+      <div class="item"><h4>Registros de incidentes</h4><p>Hora, causa (movimiento, sabotaje, pánico por voz, contraseña incorrecta, señuelo), puntuación de movimiento, perfil usado, número de intentos fallidos, puntuación de voz, tu marca de falsa alarma, ubicación y enlaces a las fotos y al audio.</p></div>
+      <div class="item"><h4>Contraseñas y desbloqueo</h4><p>Tus contraseñas maestra y señuelo, guardadas solo como hashes bcrypt de un solo sentido, y el contador de intentos fallidos. La huella la comprueba Android: la app solo sabe si la comprobación fue correcta y nunca recibe datos de tu huella.</p></div>
+      <div class="item"><h4>Ajustes</h4><p>Tus preferencias y horarios, el número de tu contacto de emergencia y, si conectas Drive, el correo de la cuenta de Google conectada (para mostrar qué cuenta está vinculada).</p></div>
+      <div class="item"><h4>Datos de apoyo</h4><p>El tema elegido, el total de tus propinas, tu rango en el Camino de autorización, el número de propinas y los identificadores de compra de Google Play, para que cada propina cuente una sola vez.</p></div>
+    </div>
+  </section>
+
+  <section class="s" id="es-4">
+    <h2 class="h"><span class="n">04 //</span>Cuándo salen datos del teléfono</h2>
+    <p>Solo en las situaciones siguientes. Ninguna me envía nada a mí.</p>
+
+    <h3 class="sub"><span class="n">4.1</span>Subida de pruebas a Google Drive (opcional)</h3>
+    <p>Si conectas Google Drive en Ajustes, la app sube las fotos, los clips de audio y un pequeño informe de cada incidente a una carpeta llamada <b>“Byte-Trap Protocol Evidence”</b> en <b>tu propio</b> Google Drive, para que las pruebas sobrevivan aunque se lleven el teléfono. El informe contiene la hora, la causa, la posición GPS, la puntuación de movimiento, el nombre del perfil, el número de intentos fallidos, si se usó el señuelo, el fabricante y modelo de tu teléfono y, en un pánico por voz, la puntuación de voz y el modo.</p>
+    <p>La app pide a Google tres permisos: <code>drive.file</code>, que solo le deja ver y gestionar los archivos que ella misma creó (no el resto de tu Drive), y <code>openid</code> + <code>email</code>, solo para mostrar qué cuenta está conectada. Los tokens de inicio de sesión se guardan cifrados en tu teléfono. Nunca los recibo y no tengo acceso a tu Drive. Puedes desconectar en cualquier momento en Ajustes, lo que revoca el acceso de la app; los archivos ya subidos se quedan en tu Drive hasta que los borres. Tu Drive se rige por la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">Política de Privacidad de Google</a>.</p>
+
+    <h3 class="sub"><span class="n">4.2</span>SMS de emergencia (opcional; no en todas las ediciones)</h3>
+    <p>Si añades un contacto de emergencia, la app envía un SMS a ese número desde tu propia SIM cuando salta una alarma: la hora, tus coordenadas GPS y un enlace de Google Maps, repetido cada 3 minutos mientras dura la alarma. Durante el seguimiento señuelo envía el mismo tipo de mensaje en silencio cada 3 minutos. Un mensaje de prueba solo se envía cuando lo pides en Ajustes. Los mensajes pasan por tu operador con tus tarifas normales. Los SMS no están cifrados, así que tu operador y el destinatario pueden leerlos.</p>
+
+    <h3 class="sub"><span class="n">4.3</span>Propinas con Google Play (opcional)</h3>
+    <p>Las propinas las procesa por completo el sistema de pago de Google Play. Google gestiona tus datos de pago según sus propias condiciones y política de privacidad; la app solo recibe la confirmación de la compra. Como vendedor, recibo de Google registros limitados de la transacción, como un número de pedido, la fecha, el producto, el precio y el país, pero nunca los datos de tu tarjeta o tu banco.</p>
+
+    <h3 class="sub"><span class="n">4.4</span>Copia de seguridad de Android</h3>
+    <p>Si la copia de seguridad de Android está activada, Google guarda una pequeña parte de la app: tu idioma, tu tema, tu progreso en el Camino de autorización (con los identificadores de compra) y el interruptor de sonidos del bote de propinas. Quedan fuera a propósito: contraseñas, ajustes, el número de emergencia, incidentes, fotos, audio, ubicaciones, el inicio de sesión de Drive y todos los datos de voz. Las copias las gestiona Google y se pueden desactivar en los ajustes del teléfono.</p>
+
+    <h3 class="sub"><span class="n">4.5</span>Servicios de ubicación</h3>
+    <p>Para conocer tu posición, la app usa los servicios de ubicación de Android que proporcionan los servicios de Google Play. Cómo trata Google los datos de ubicación en tu dispositivo depende de los ajustes del dispositivo y de la Política de Privacidad de Google.</p>
+
+    <h3 class="sub"><span class="n">4.6</span>Lo que compartes tú</h3>
+    <p>Si compartes un informe desde el registro de incidentes, abres un enlace de mapa o me escribes para pedir ayuda, la información va adonde la envías, con la app que elijas.</p>
+
+    <h3 class="sub"><span class="n">4.7</span>Estadísticas de fallos</h3>
+    <p>La app no contiene código de analíticas ni de informes de fallos. Si permitiste que Android comparta datos de uso y diagnóstico con Google, Google puede darme estadísticas anónimas de fallos y rendimiento a través de Google Play Console.</p>
+  </section>
+
+  <section class="s" id="es-5">
+    <h2 class="h"><span class="n">05 //</span>Cámara, micrófono y ubicación</h2>
+    <p><b>Cámara.</b> Se usa solo para fotografiar a quien manipula el teléfono en los eventos de la sección 03. La captura es silenciosa. No hay vídeo ni uso de la cámara mientras la trampa simplemente está armada.</p>
+    <p><b>Micrófono.</b> Se usa para el audio opcional como prueba y para Voice Guard. Una vez activado, Voice Guard sigue escuchando en segundo plano, incluso con la app cerrada o la pantalla apagada, hasta que lo desactives. Mientras tanto se muestra siempre una notificación y Android enciende su indicador de micrófono. El sonido se analiza en memoria en el teléfono y se descarta: nada se graba, guarda ni envía mientras escucha. Solo si el audio como prueba está activado se conservan los 5 segundos anteriores a un disparo y un clip de 15 segundos, como prueba del incidente.</p>
+    <p><b>Ubicación.</b> Se usa solo en los momentos de la sección 03. Puede leerse con la pantalla apagada, pero solo mientras la app ejecuta una tarea de protección activa con su notificación permanente. La app no pide el permiso aparte de Android de ubicación “todo el tiempo” y no te rastrea en el uso diario.</p>
+    <div class="warn"><b>Discreta por diseño.</b> Las fotos, el audio y la ubicación se capturan en silencio, y durante el seguimiento señuelo la notificación que exige Android solo dice que la trampa está desarmada y se oculta en la pantalla de bloqueo. Estas funciones existen para recuperar un teléfono robado. Úsalas solo en un teléfono tuyo o que estés autorizado a proteger, respeta las leyes sobre grabar a personas de tu país y avisa a tu contacto de emergencia de que puede recibir mensajes de alerta.</div>
+  </section>
+
+  <section class="s" id="es-6">
+    <h2 class="h"><span class="n">06 //</span>Permisos y para qué sirven</h2>
+    <p>Puedes rechazar o quitar cualquier permiso en los ajustes de Android. Solo dejan de funcionar las funciones que lo necesitan; el resto sigue funcionando.</p>
+    <div class="perm">
+      <div><b>Cámara</b><span>Fotos de quien manipula el teléfono en alarmas, contraseñas incorrectas y uso del señuelo.</span></div>
+      <div><b>Ubicación (precisa y aproximada)</b><span>Posición en los incidentes, el seguimiento señuelo y el SMS de emergencia.</span></div>
+      <div><b>Micrófono</b><span>Audio opcional como prueba y la escucha local de Voice Guard.</span></div>
+      <div><b>Enviar SMS</b><span>Alertas de emergencia a tu contacto elegido (solo en ediciones con SMS). La app nunca lee tus mensajes.</span></div>
+      <div><b>Notificaciones</b><span>Muestra el estado de la protección y te avisa.</span></div>
+      <div><b>Alertas a pantalla completa</b><span>Muestra la cuenta atrás y la alarma sobre la pantalla de bloqueo.</span></div>
+      <div><b>Mostrar sobre otras apps</b><span>Pone la pantalla de alarma delante mientras usas otra app.</span></div>
+      <div><b>Alarmas y recordatorios</b><span>Temporizadores puntuales para el armado programado y el vigilante que mantiene viva la protección.</span></div>
+      <div><b>Ignorar la optimización de batería</b><span>Evita que Android detenga la protección en silencio durante la noche.</span></div>
+      <div><b>Acceso a No molestar</b><span>Permite que suene la sirena cuando No molestar la silenciaría.</span></div>
+      <div><b>Administrador del dispositivo</b><span>Solo para bloquear la pantalla cuando salta la trampa. No puede leer tus datos, cambiar tu PIN ni borrar el teléfono.</span></div>
+      <div><b>Huella / biometría</b><span>Te deja desarmar con tu huella. La comprueba Android; la app nunca ve datos de tu huella.</span></div>
+      <div><b>Iniciar al encender</b><span>Restablece la protección tras reiniciar el teléfono.</span></div>
+      <div><b>Servicios en primer plano</b><span>Mantienen en marcha la trampa, Voice Guard y la captura de pruebas, siempre con una notificación visible.</span></div>
+      <div><b>Sensores de movimiento de alta frecuencia</b><span>Detección de movimiento precisa.</span></div>
+      <div><b>Vibrar, mantener activo</b><span>Vibración de la alarma y tiempos fiables.</span></div>
+      <div><b>Internet</b><span>Solo para subir a tu Google Drive y para las propinas de Google Play.</span></div>
+      <div><b>Facturación de Google Play</b><span>Propinas opcionales, procesadas por Google Play.</span></div>
+    </div>
+  </section>
+
+  <section class="s" id="es-7">
+    <h2 class="h"><span class="n">07 //</span>Lo que la app nunca hace</h2>
+    <ul class="never">
+      <li>Mostrar anuncios o usar identificadores publicitarios</li>
+      <li>Incluir analíticas, telemetría o SDK de seguimiento</li>
+      <li>Vender, alquilar o compartir tus datos personales</li>
+      <li>Perfilarte o tomar decisiones automatizadas sobre ti</li>
+      <li>Crear una cuenta conmigo o enviar datos a mis servidores</li>
+      <li>Leer tus contactos, mensajes, registro de llamadas, archivos o galería</li>
+    </ul>
+  </section>
+
+  <section class="s" id="es-8">
+    <h2 class="h"><span class="n">08 //</span>Cuánto tiempo se guardan los datos</h2>
+    <p>En tu teléfono, los datos se quedan hasta que los borres: un incidente cada vez o todos a la vez en el registro de incidentes, tus datos de voz en los ajustes de Voice Guard, o todo con “Borrar todos los datos” en Ajustes. Desinstalar la app lo elimina todo del teléfono.</p>
+    <p>Las copias subidas a tu Drive se quedan hasta que las borres allí. Los SMS se quedan en el teléfono de tu contacto. Las copias de seguridad siguen las reglas de Google. Los correos de soporte se guardan solo el tiempo necesario para ayudarte.</p>
+  </section>
+
+  <section class="s" id="es-9">
+    <h2 class="h"><span class="n">09 //</span>Seguridad</h2>
+    <ul>
+      <li>Todo se guarda en el almacenamiento privado de la app.</li>
+      <li>Las contraseñas se guardan solo como hashes bcrypt; la espera crece tras cada intento fallido.</li>
+      <li>Los datos de voz y el token de Drive se cifran con claves guardadas en el Android Keystore.</li>
+      <li>Todo el tráfico de red va a Google por conexiones HTTPS cifradas.</li>
+    </ul>
+    <p>Ningún sistema es perfectamente seguro, pero la app está hecha para que no haya nada en ningún servidor mío que pueda filtrarse.</p>
+  </section>
+
+  <section class="s" id="es-10">
+    <h2 class="h"><span class="n">10 //</span>Tus derechos y opciones</h2>
+    <p>Controlas tus datos directamente en la app (secciones 06 y 08). Como no los tengo, no puedo verlos, exportarlos ni borrarlos por ti, pero tú puedes hacerlo cuando quieras.</p>
+    <p>Según dónde vivas (por ejemplo, con el RGPD de la UE y el Reino Unido, la LGPD de Brasil o la CCPA/CPRA de California), tienes derecho a acceder, rectificar, suprimir y portar tus datos personales, a oponerte al tratamiento y a retirar tu consentimiento. Estos derechos se aplican por completo a lo que yo sí tenga, que en la práctica son solo los correos que me envías. No vendo ni comparto información personal según la definición de la CCPA.</p>
+    <p>El tratamiento en tu teléfono se hace a petición tuya, para ofrecer las funciones que activas. Responder a tus correos se basa en mi interés legítimo en dar soporte. También puedes reclamar ante tu autoridad de protección de datos.</p>
+  </section>
+
+  <section class="s" id="es-11">
+    <h2 class="h"><span class="n">11 //</span>Menores</h2>
+    <p>La app está pensada para dueños de teléfonos y no está dirigida a menores de 13 años. No recopilo a sabiendas datos personales de menores; como la app no me envía nada, no me llega ningún dato de ese tipo.</p>
+  </section>
+
+  <section class="s" id="es-12">
+    <h2 class="h"><span class="n">12 //</span>Transferencias internacionales</h2>
+    <p>Yo no guardo nada. Los datos que decides enviar van a Google (Drive, copia de seguridad, Google Play) y a tu operador móvil, que pueden tratarlos en otros países con sus propias garantías.</p>
+  </section>
+
+  <section class="s" id="es-13">
+    <h2 class="h"><span class="n">13 //</span>Declaración sobre las API de Google</h2>
+    <p>El uso por parte de Byte-Trap Protocol de la información recibida de las API de Google, y su transferencia a cualquier otra app, se ajustará a la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Política de Datos de Usuario de los Servicios de API de Google</a> (Google API Services User Data Policy), incluidos los requisitos de Uso Limitado.</p>
+    <p>Los datos de usuario de Google solo se usan para subir tus pruebas a tu propio Drive y para mostrar qué cuenta está conectada. Nunca se usan para publicidad, nunca se transfieren a nadie y nunca los leen personas.</p>
+  </section>
+
+  <section class="s" id="es-14">
+    <h2 class="h"><span class="n">14 //</span>Cambios en esta política</h2>
+    <p>Si esta política cambia, también cambia la fecha de arriba. Los cambios importantes se mencionarán además en las notas de actualización de la app en Google Play. Las versiones anteriores siguen visibles en el historial público de esta página.</p>
+  </section>
+
+  <section class="s" id="es-15">
+    <h2 class="h"><span class="n">15 //</span>Contacto</h2>
+    <p>¿Preguntas, solicitudes o dudas sobre privacidad? Leo todos los mensajes.</p>
+    <div class="contact"><a class="btn" href="mailto:pepe.lando01@gmail.com"><svg><use href="#i-mail"/></svg>pepe.lando01@gmail.com</a><span>Pepe Lando, desarrollador de Byte-Trap Protocol</span></div>
+  </section>
+</article>
+
+<!-- ============================================================ PORTUGUÊS (BRASIL) -->
+<article id="pt" lang="pt-BR">
+  <div class="hero">
+    <div class="tag">Política de privacidade</div>
+    <h1>Seu celular. Seus dados.</h1>
+    <p class="lead">Byte-Trap Protocol é um alarme antifurto para Android criado por um desenvolvedor independente. Esta política explica em palavras simples o que o app faz com suas informações. Resumindo: elas ficam no seu celular.</p>
+    <div class="chips">
+      <span class="chip">Última atualização <b>6 de dezembro de 2026</b></span>
+      <span class="chip">App <b>Byte-Trap Protocol</b></span>
+      <span class="chip">Desenvolvedor <b>Pepe Lando</b></span>
+    </div>
+  </div>
+
+  <div class="glance">
+    <div class="card"><div class="ic"><svg><use href="#i-phone"/></svg></div><h3>Seu celular, não meus servidores</h3><p>Não tenho servidores e o app não tem sistema de contas. Nada do que o app registra chega até mim.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-wall"/></svg></div><h3>Nada sai sem a sua permissão</h3><p>Os dados só saem do celular por recursos que você ativa: envios para o seu próprio Google Drive e alertas por SMS a um contato que você escolhe.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-eyeoff"/></svg></div><h3>Sem anúncios. Sem rastreadores. Nunca.</h3><p>Sem publicidade, sem análises, sem código de rastreamento. Seus dados nunca são vendidos, alugados nem compartilhados.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-cam"/></svg></div><h3>Os sensores só protegem</h3><p>A câmera, o microfone e a localização são usados só para pegar um ladrão ou avisar você, nunca para traçar seu perfil.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>A proteção é grátis</h3><p>Todos os recursos de proteção são grátis. As gorjetas opcionais são processadas inteiramente pelo Google Play; eu nunca vejo seu cartão.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-trash"/></svg></div><h3>Você no controle</h3><p>Apague um incidente, tudo, ou seus dados de voz quando quiser. Desinstalar remove tudo do celular.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Sumário">
+    <h2>Sumário</h2>
+    <ol>
+      <li><a href="#pt-1"><span class="n">01</span>Quem é o responsável</a></li>
+      <li><a href="#pt-2"><span class="n">02</span>Tudo no aparelho</a></li>
+      <li><a href="#pt-3"><span class="n">03</span>O que o app trata no seu celular</a></li>
+      <li><a href="#pt-4"><span class="n">04</span>Quando os dados saem do celular</a></li>
+      <li><a href="#pt-5"><span class="n">05</span>Câmera, microfone e localização</a></li>
+      <li><a href="#pt-6"><span class="n">06</span>Permissões e para que servem</a></li>
+      <li><a href="#pt-7"><span class="n">07</span>O que o app nunca faz</a></li>
+      <li><a href="#pt-8"><span class="n">08</span>Por quanto tempo os dados ficam</a></li>
+      <li><a href="#pt-9"><span class="n">09</span>Segurança</a></li>
+      <li><a href="#pt-10"><span class="n">10</span>Seus direitos e escolhas</a></li>
+      <li><a href="#pt-11"><span class="n">11</span>Crianças</a></li>
+      <li><a href="#pt-12"><span class="n">12</span>Transferências internacionais</a></li>
+      <li><a href="#pt-13"><span class="n">13</span>Declaração sobre as APIs do Google</a></li>
+      <li><a href="#pt-14"><span class="n">14</span>Mudanças nesta política</a></li>
+      <li><a href="#pt-15"><span class="n">15</span>Contato</a></li>
+    </ol>
+  </nav>
+
+  <section class="s" id="pt-1">
+    <h2 class="h"><span class="n">01 //</span>Quem é o responsável</h2>
+    <p>O Byte-Trap Protocol (“o app”) é desenvolvido e publicado por <b>Pepe Lando</b>, desenvolvedor independente (“eu”). Sou o responsável por esta política. Para qualquer dúvida sobre ela ou sobre seus dados, escreva para <a href="mailto:pepe.lando01@gmail.com">pepe.lando01@gmail.com</a>.</p>
+    <p>Esta política vale para o app Byte-Trap Protocol para Android (pacote <code>com.pepelando.bytetrap</code>) distribuído pelo Google Play, em todas as edições, inclusive as que não têm o recurso de SMS. Ela também explica o papel dos serviços do Google em que o app se apoia.</p>
+  </section>
+
+  <section class="s" id="pt-2">
+    <h2 class="h"><span class="n">02 //</span>Tudo no aparelho</h2>
+    <p>O app funciona no seu celular. A detecção de movimento, a captura de evidências, o registro de incidentes e a escuta do Voice Guard acontecem localmente. Não opero nenhum servidor, banco de dados ou serviço de análise, então não existe nenhuma cópia das suas informações do meu lado.</p>
+    <p>As informações só saem do seu celular nas situações da seção 04, e cada uma depende de você.</p>
+    <div class="note">A proteção nunca está à venda. Todos os recursos de proteção são grátis e completos. As gorjetas opcionais só desbloqueiam temas visuais e nunca mudam o quanto seu celular está protegido.</div>
+  </section>
+
+  <section class="s" id="pt-3">
+    <h2 class="h"><span class="n">03 //</span>O que o app trata no seu celular</h2>
+    <p>Dependendo dos recursos que você ativar, o app pode criar ou usar as informações abaixo. Elas ficam no armazenamento privado do app, que outros apps não conseguem ler.</p>
+    <div class="grid">
+      <div class="item"><h4>Movimento e estado do aparelho</h4><p>Leituras do acelerômetro e do giroscópio enquanto a armadilha está armada, e eventos de carregador, modo avião e microfone bloqueado se você ativar os gatilhos de sabotagem. São analisadas na memória para detectar um furto; as leituras brutas não são salvas.</p></div>
+      <div class="item"><h4>Fotos</h4><p>Tiradas em silêncio: uma sequência de 3 a 5 a cada alarme; uma por senha errada a partir da segunda tentativa nas telas de desarme e de alarme; uma quando a senha isca é usada e depois uma a cada 10 minutos durante o rastreamento da isca. Mostram quem estiver na frente da câmera.</p></div>
+      <div class="item"><h4>Localização</h4><p>Sua posição GPS nos alarmes, a partir da terceira senha errada, durante o rastreamento da isca e para o SMS de emergência. Salva junto com o incidente correspondente.</p></div>
+      <div class="item"><h4>Áudio como evidência</h4><p>Só se você ativar: um clipe de 15 segundos em um alarme e, depois de um pânico por voz, os 5 segundos antes do disparo.</p></div>
+      <div class="item"><h4>Configuração do Voice Guard</h4><p>Suas 10 amostras gravadas da frase secreta e o que o Voice Guard aprendeu com elas, criptografado com uma chave que nunca sai do celular. Sua frase nunca é salva como texto.</p></div>
+      <div class="item"><h4>Registros de incidentes</h4><p>Hora, causa (movimento, sabotagem, pânico por voz, senha errada, isca), pontuação de movimento, perfil usado, número de tentativas erradas, pontuação de voz, sua marcação de alarme falso, localização e links para as fotos e o áudio.</p></div>
+      <div class="item"><h4>Senhas e desbloqueio</h4><p>Suas senhas mestra e isca, guardadas só como hashes bcrypt de mão única, e o contador de tentativas erradas. A digital é verificada pelo Android: o app só sabe se a verificação deu certo e nunca recebe dados da sua digital.</p></div>
+      <div class="item"><h4>Configurações</h4><p>Suas preferências e horários, o número do seu contato de emergência e, se você conectar o Drive, o e-mail da conta Google conectada (para mostrar qual conta está vinculada).</p></div>
+      <div class="item"><h4>Dados de apoiador</h4><p>O tema escolhido, o total das suas gorjetas, sua patente no Caminho de autorização, o número de gorjetas e os identificadores de compra do Google Play, para que cada gorjeta conte uma única vez.</p></div>
+    </div>
+  </section>
+
+  <section class="s" id="pt-4">
+    <h2 class="h"><span class="n">04 //</span>Quando os dados saem do celular</h2>
+    <p>Só nas situações abaixo. Nenhuma delas envia nada para mim.</p>
+
+    <h3 class="sub"><span class="n">4.1</span>Envio de evidências ao Google Drive (opcional)</h3>
+    <p>Se você conectar o Google Drive nas Configurações, o app envia as fotos, os clipes de áudio e um pequeno relatório de cada incidente para uma pasta chamada <b>“Byte-Trap Protocol Evidence”</b> no <b>seu próprio</b> Google Drive, para que as evidências sobrevivam mesmo se levarem o celular. O relatório contém a hora, a causa, a posição GPS, a pontuação de movimento, o nome do perfil, o número de tentativas erradas, se a isca foi usada, o fabricante e o modelo do seu celular e, num pânico por voz, a pontuação de voz e o modo.</p>
+    <p>O app pede ao Google três permissões: <code>drive.file</code>, que só deixa ver e gerenciar os arquivos que o próprio app criou (não o resto do seu Drive), e <code>openid</code> + <code>email</code>, só para mostrar qual conta está conectada. Os tokens de login ficam criptografados no seu celular. Eu nunca os recebo e não tenho acesso ao seu Drive. Você pode desconectar a qualquer momento nas Configurações, o que revoga o acesso do app; os arquivos já enviados ficam no seu Drive até você apagá-los. Seu Drive segue a <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a>.</p>
+
+    <h3 class="sub"><span class="n">4.2</span>SMS de emergência (opcional; não em todas as edições)</h3>
+    <p>Se você adicionar um contato de emergência, o app envia um SMS para esse número pelo seu próprio chip quando um alarme dispara: a hora, suas coordenadas GPS e um link do Google Maps, repetido a cada 3 minutos enquanto o alarme durar. Durante o rastreamento da isca, ele envia o mesmo tipo de mensagem em silêncio a cada 3 minutos. Uma mensagem de teste só é enviada quando você pede nas Configurações. As mensagens passam pela sua operadora, com as suas tarifas normais. SMS não é criptografado, então sua operadora e o destinatário podem lê-los.</p>
+
+    <h3 class="sub"><span class="n">4.3</span>Gorjetas pelo Google Play (opcional)</h3>
+    <p>As gorjetas são processadas inteiramente pelo sistema de pagamento do Google Play. O Google cuida dos seus dados de pagamento segundo os próprios termos e política de privacidade; o app só recebe a confirmação da compra. Como vendedor, recebo do Google registros limitados da transação, como número do pedido, data, produto, preço e país, mas nunca os dados do seu cartão ou banco.</p>
+
+    <h3 class="sub"><span class="n">4.4</span>Backup do Android</h3>
+    <p>Se o backup do Android estiver ativo, o Google guarda uma pequena parte do app: seu idioma, seu tema, seu progresso no Caminho de autorização (com os identificadores de compra) e a chave de sons da caixinha de gorjetas. Ficam de fora de propósito: senhas, configurações, o número de emergência, incidentes, fotos, áudio, localizações, o login do Drive e todos os dados de voz. Os backups são cuidados pelo Google e podem ser desativados nas configurações do celular.</p>
+
+    <h3 class="sub"><span class="n">4.5</span>Serviços de localização</h3>
+    <p>Para saber sua posição, o app usa os serviços de localização do Android fornecidos pelo Google Play Services. A forma como o Google trata dados de localização no seu aparelho depende das configurações do aparelho e da Política de Privacidade do Google.</p>
+
+    <h3 class="sub"><span class="n">4.6</span>O que você mesmo compartilha</h3>
+    <p>Se você compartilhar um relatório pelo registro de incidentes, abrir um link de mapa ou me escrever pedindo suporte, a informação vai para onde você a enviar, pelo app que escolher.</p>
+
+    <h3 class="sub"><span class="n">4.7</span>Estatísticas de falhas</h3>
+    <p>O app não tem código de análise nem de relatórios de falhas. Se você permitiu que o Android compartilhe dados de uso e diagnóstico com o Google, o Google pode me dar estatísticas anônimas de falhas e desempenho pelo Google Play Console.</p>
+  </section>
+
+  <section class="s" id="pt-5">
+    <h2 class="h"><span class="n">05 //</span>Câmera, microfone e localização</h2>
+    <p><b>Câmera.</b> Usada só para fotografar quem mexe no celular nos eventos da seção 03. A captura é silenciosa. Não há vídeo nem uso da câmera enquanto a armadilha está apenas armada.</p>
+    <p><b>Microfone.</b> Usado para o áudio opcional como evidência e para o Voice Guard. Depois de ativado, o Voice Guard continua escutando em segundo plano, mesmo com o app fechado ou a tela desligada, até você desligá-lo. Uma notificação fica visível o tempo todo e o Android mostra o indicador de microfone. O som é analisado na memória do celular e descartado: nada é gravado, salvo nem enviado enquanto ele escuta. Só se o áudio como evidência estiver ativo são guardados os 5 segundos antes de um disparo e um clipe de 15 segundos, como evidência do incidente.</p>
+    <p><b>Localização.</b> Usada só nos momentos da seção 03. Pode ser lida com a tela desligada, mas só enquanto o app executa uma tarefa de proteção ativa com a notificação permanente. O app não pede a permissão separada do Android de localização “o tempo todo” e não rastreia você no uso diário.</p>
+    <div class="warn"><b>Discreto por design.</b> Fotos, áudio e localização são capturados em silêncio, e durante o rastreamento da isca a notificação exigida pelo Android só diz que a armadilha está desarmada e fica oculta na tela de bloqueio. Esses recursos existem para recuperar um celular roubado. Use-os só em um celular seu ou que você tenha autorização para proteger, respeite as leis sobre gravar pessoas no seu país e avise seu contato de emergência que ele pode receber mensagens de alerta.</div>
+  </section>
+
+  <section class="s" id="pt-6">
+    <h2 class="h"><span class="n">06 //</span>Permissões e para que servem</h2>
+    <p>Você pode recusar ou remover qualquer permissão nas configurações do Android. Só param de funcionar os recursos que precisam dela; o resto continua funcionando.</p>
+    <div class="perm">
+      <div><b>Câmera</b><span>Fotos de quem mexe no celular em alarmes, senhas erradas e uso da isca.</span></div>
+      <div><b>Localização (precisa e aproximada)</b><span>Posição nos incidentes, no rastreamento da isca e no SMS de emergência.</span></div>
+      <div><b>Microfone</b><span>Áudio opcional como evidência e a escuta local do Voice Guard.</span></div>
+      <div><b>Enviar SMS</b><span>Alertas de emergência ao contato escolhido (só nas edições com SMS). O app nunca lê suas mensagens.</span></div>
+      <div><b>Notificações</b><span>Mostra o estado da proteção e avisa você.</span></div>
+      <div><b>Alertas em tela cheia</b><span>Mostra a contagem regressiva e o alarme sobre a tela de bloqueio.</span></div>
+      <div><b>Sobrepor a outros apps</b><span>Traz a tela de alarme para a frente enquanto você usa outro app.</span></div>
+      <div><b>Alarmes e lembretes</b><span>Timers pontuais para o armamento programado e o vigia que mantém a proteção ativa.</span></div>
+      <div><b>Ignorar otimização de bateria</b><span>Impede que o Android encerre a proteção em silêncio durante a noite.</span></div>
+      <div><b>Acesso ao Não perturbe</b><span>Permite que a sirene toque quando o Não perturbe a silenciaria.</span></div>
+      <div><b>Administrador do dispositivo</b><span>Só para bloquear a tela quando a armadilha dispara. Não pode ler seus dados, trocar seu PIN nem apagar o celular.</span></div>
+      <div><b>Digital / biometria</b><span>Permite desarmar com a digital. Quem verifica é o Android; o app nunca vê dados da digital.</span></div>
+      <div><b>Executar ao iniciar</b><span>Restaura a proteção depois que o celular reinicia.</span></div>
+      <div><b>Serviços em primeiro plano</b><span>Mantêm a armadilha, o Voice Guard e a captura de evidências funcionando, sempre com uma notificação visível.</span></div>
+      <div><b>Sensores de movimento de alta frequência</b><span>Detecção de movimento precisa.</span></div>
+      <div><b>Vibrar, manter ativo</b><span>Vibração do alarme e tempos confiáveis.</span></div>
+      <div><b>Internet</b><span>Só para envios ao seu Google Drive e para as gorjetas do Google Play.</span></div>
+      <div><b>Faturamento do Google Play</b><span>Gorjetas opcionais, processadas pelo Google Play.</span></div>
+    </div>
+  </section>
+
+  <section class="s" id="pt-7">
+    <h2 class="h"><span class="n">07 //</span>O que o app nunca faz</h2>
+    <ul class="never">
+      <li>Mostrar anúncios ou usar IDs de publicidade</li>
+      <li>Incluir análises, telemetria ou SDKs de rastreamento</li>
+      <li>Vender, alugar ou compartilhar seus dados pessoais</li>
+      <li>Traçar seu perfil ou tomar decisões automatizadas sobre você</li>
+      <li>Criar uma conta comigo ou enviar dados aos meus servidores</li>
+      <li>Ler seus contatos, mensagens, registro de chamadas, arquivos ou galeria</li>
+    </ul>
+  </section>
+
+  <section class="s" id="pt-8">
+    <h2 class="h"><span class="n">08 //</span>Por quanto tempo os dados ficam</h2>
+    <p>No seu celular, os dados ficam até você apagá-los: um incidente por vez ou todos de uma vez no registro de incidentes, seus dados de voz nas configurações do Voice Guard, ou tudo com “Apagar todos os dados” nas Configurações. Desinstalar o app remove tudo do celular.</p>
+    <p>As cópias enviadas ao seu Drive ficam até você apagá-las lá. Os SMS ficam no celular do seu contato. Os backups seguem as regras do Google. E-mails de suporte são guardados só pelo tempo necessário para ajudar você.</p>
+  </section>
+
+  <section class="s" id="pt-9">
+    <h2 class="h"><span class="n">09 //</span>Segurança</h2>
+    <ul>
+      <li>Tudo fica no armazenamento privado do app.</li>
+      <li>As senhas são guardadas só como hashes bcrypt; a espera aumenta após tentativas erradas.</li>
+      <li>Os dados de voz e o token do Drive são criptografados com chaves guardadas no Android Keystore.</li>
+      <li>Todo o tráfego de rede vai para o Google por conexões HTTPS criptografadas.</li>
+    </ul>
+    <p>Nenhum sistema é perfeitamente seguro, mas o app foi feito para que não exista nada em nenhum servidor meu que possa vazar.</p>
+  </section>
+
+  <section class="s" id="pt-10">
+    <h2 class="h"><span class="n">10 //</span>Seus direitos e escolhas</h2>
+    <p>Você controla seus dados diretamente no app (seções 06 e 08). Como eu não os tenho, não posso vê-los, exportá-los nem apagá-los por você, mas você pode fazer isso a qualquer momento.</p>
+    <p>Dependendo de onde você mora (por exemplo, pela LGPD no Brasil, pelo GDPR na UE e no Reino Unido ou pela CCPA/CPRA na Califórnia), você tem direito de acessar, corrigir, eliminar e portar seus dados pessoais, de se opor ao tratamento e de revogar o consentimento. Esses direitos valem integralmente para o que eu de fato tiver, que na prática são só os e-mails que você me envia. Não vendo nem compartilho informações pessoais conforme a definição da CCPA.</p>
+    <p>O tratamento no seu celular acontece a seu pedido, para oferecer os recursos que você ativa. Responder aos seus e-mails se baseia no meu legítimo interesse em prestar suporte. Você também pode reclamar à autoridade de proteção de dados do seu país (no Brasil, a ANPD).</p>
+  </section>
+
+  <section class="s" id="pt-11">
+    <h2 class="h"><span class="n">11 //</span>Crianças</h2>
+    <p>O app é feito para donos de celulares e não é direcionado a menores de 13 anos. Não coleto intencionalmente dados pessoais de crianças; como o app não me envia nada, nenhum dado desse tipo chega até mim.</p>
+  </section>
+
+  <section class="s" id="pt-12">
+    <h2 class="h"><span class="n">12 //</span>Transferências internacionais</h2>
+    <p>Eu não guardo nada. Os dados que você decide enviar vão para o Google (Drive, backup, Google Play) e para a sua operadora, que podem tratá-los em outros países com as próprias salvaguardas.</p>
+  </section>
+
+  <section class="s" id="pt-13">
+    <h2 class="h"><span class="n">13 //</span>Declaração sobre as APIs do Google</h2>
+    <p>O uso pelo Byte-Trap Protocol das informações recebidas das APIs do Google, e sua transferência para qualquer outro app, seguirá a <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a> (Google API Services User Data Policy), incluindo os requisitos de Uso Limitado.</p>
+    <p>Os dados de usuário do Google são usados só para enviar suas evidências ao seu próprio Drive e para mostrar qual conta está conectada. Nunca são usados para publicidade, nunca são transferidos a ninguém e nunca são lidos por pessoas.</p>
+  </section>
+
+  <section class="s" id="pt-14">
+    <h2 class="h"><span class="n">14 //</span>Mudanças nesta política</h2>
+    <p>Se esta política mudar, a data no topo também muda. Mudanças importantes também serão mencionadas nas notas de atualização do app no Google Play. As versões anteriores continuam visíveis no histórico público desta página.</p>
+  </section>
+
+  <section class="s" id="pt-15">
+    <h2 class="h"><span class="n">15 //</span>Contato</h2>
+    <p>Dúvidas, pedidos ou preocupações sobre privacidade? Eu leio todas as mensagens.</p>
+    <div class="contact"><a class="btn" href="mailto:pepe.lando01@gmail.com"><svg><use href="#i-mail"/></svg>pepe.lando01@gmail.com</a><span>Pepe Lando, desenvolvedor do Byte-Trap Protocol</span></div>
+  </section>
+</article>
+
+<!-- ============================================================ FRANÇAIS -->
+<article id="fr" lang="fr">
+  <div class="hero">
+    <div class="tag">Politique de confidentialité</div>
+    <h1>Votre téléphone. Vos données.</h1>
+    <p class="lead">Byte-Trap Protocol est une alarme antivol pour Android créée par un développeur indépendant. Cette politique explique simplement ce que l’application fait de vos informations. En bref : elles restent sur votre téléphone.</p>
+    <div class="chips">
+      <span class="chip">Dernière mise à jour <b>6 décembre 2026</b></span>
+      <span class="chip">Application <b>Byte-Trap Protocol</b></span>
+      <span class="chip">Développeur <b>Pepe Lando</b></span>
+    </div>
+  </div>
+
+  <div class="glance">
+    <div class="card"><div class="ic"><svg><use href="#i-phone"/></svg></div><h3>Votre téléphone, pas mes serveurs</h3><p>Je n’ai aucun serveur et l’application n’a pas de système de comptes. Rien de ce qu’elle enregistre ne m’arrive jamais.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-wall"/></svg></div><h3>Rien ne sort sans votre accord</h3><p>Les données ne quittent le téléphone que par des fonctions que vous activez : envois vers votre propre Google Drive et alertes SMS à un contact de votre choix.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-eyeoff"/></svg></div><h3>Pas de pub. Pas de traceurs. Jamais.</h3><p>Pas de publicité, pas de statistiques, pas de code de suivi. Vos données ne sont jamais vendues, louées ni partagées.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-cam"/></svg></div><h3>Les capteurs ne servent qu’à protéger</h3><p>La caméra, le micro et la position ne servent qu’à attraper un voleur ou à vous alerter, jamais à vous profiler.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>La protection est gratuite</h3><p>Toutes les fonctions de protection sont gratuites. Les pourboires facultatifs sont entièrement gérés par Google Play ; je ne vois jamais votre carte.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-trash"/></svg></div><h3>Vous gardez le contrôle</h3><p>Supprimez un incident, tout, ou vos données vocales quand vous voulez. La désinstallation efface tout du téléphone.</p></div>
+  </div>
+
+  <nav class="toc" aria-label="Sommaire">
+    <h2>Sommaire</h2>
+    <ol>
+      <li><a href="#fr-1"><span class="n">01</span>Responsable</a></li>
+      <li><a href="#fr-2"><span class="n">02</span>Tout sur l’appareil</a></li>
+      <li><a href="#fr-3"><span class="n">03</span>Ce que l’application traite sur votre téléphone</a></li>
+      <li><a href="#fr-4"><span class="n">04</span>Quand des données quittent le téléphone</a></li>
+      <li><a href="#fr-5"><span class="n">05</span>Caméra, micro et position</a></li>
+      <li><a href="#fr-6"><span class="n">06</span>Autorisations et leur rôle</a></li>
+      <li><a href="#fr-7"><span class="n">07</span>Ce que l’application ne fait jamais</a></li>
+      <li><a href="#fr-8"><span class="n">08</span>Durée de conservation</a></li>
+      <li><a href="#fr-9"><span class="n">09</span>Sécurité</a></li>
+      <li><a href="#fr-10"><span class="n">10</span>Vos droits et vos choix</a></li>
+      <li><a href="#fr-11"><span class="n">11</span>Enfants</a></li>
+      <li><a href="#fr-12"><span class="n">12</span>Transferts internationaux</a></li>
+      <li><a href="#fr-13"><span class="n">13</span>Déclaration sur les API Google</a></li>
+      <li><a href="#fr-14"><span class="n">14</span>Modifications de cette politique</a></li>
+      <li><a href="#fr-15"><span class="n">15</span>Contact</a></li>
+    </ol>
+  </nav>
+
+  <section class="s" id="fr-1">
+    <h2 class="h"><span class="n">01 //</span>Responsable</h2>
+    <p>Byte-Trap Protocol (« l’application ») est développée et publiée par <b>Pepe Lando</b>, développeur indépendant (« je »). Je suis responsable de cette politique. Pour toute question sur celle-ci ou sur vos données, écrivez à <a href="mailto:pepe.lando01@gmail.com">pepe.lando01@gmail.com</a>.</p>
+    <p>Cette politique couvre l’application Android Byte-Trap Protocol (paquet <code>com.pepelando.bytetrap</code>) distribuée sur Google Play, dans toutes ses éditions, y compris celles sans la fonction SMS. Elle explique aussi le rôle des services Google sur lesquels l’application s’appuie.</p>
+  </section>
+
+  <section class="s" id="fr-2">
+    <h2 class="h"><span class="n">02 //</span>Tout sur l’appareil</h2>
+    <p>L’application fonctionne sur votre téléphone. La détection de mouvement, la capture de preuves, le journal des incidents et l’écoute de Voice Guard se font en local. Je n’exploite aucun serveur, aucune base de données ni aucun service de statistiques : il n’existe donc aucune copie de vos informations de mon côté.</p>
+    <p>Les informations ne quittent votre téléphone que dans les situations de la section 04, et chacune dépend de vous.</p>
+    <div class="note">La protection n’est jamais à vendre. Toutes les fonctions de protection sont gratuites et complètes. Les pourboires facultatifs ne débloquent que des thèmes visuels et ne changent jamais le niveau de protection de votre téléphone.</div>
+  </section>
+
+  <section class="s" id="fr-3">
+    <h2 class="h"><span class="n">03 //</span>Ce que l’application traite sur votre téléphone</h2>
+    <p>Selon les fonctions que vous activez, l’application peut créer ou utiliser les informations suivantes. Elles sont conservées dans le stockage privé de l’application, que les autres applications ne peuvent pas lire.</p>
+    <div class="grid">
+      <div class="item"><h4>Mouvement et état de l’appareil</h4><p>Mesures de l’accéléromètre et du gyroscope pendant que le piège est armé, ainsi que les événements de chargeur, de mode avion et de micro bloqué si vous activez les déclencheurs anti-sabotage. Analysées en mémoire pour détecter un vol ; les mesures brutes ne sont pas conservées.</p></div>
+      <div class="item"><h4>Photos</h4><p>Prises en silence : une rafale de 3 à 5 à chaque alarme ; une par mot de passe erroné à partir de la deuxième tentative sur les écrans de désarmement et d’alarme ; une quand le mot de passe leurre est utilisé, puis une toutes les 10 minutes pendant le suivi par leurre. Elles montrent la personne qui se trouve devant la caméra.</p></div>
+      <div class="item"><h4>Position</h4><p>Votre position GPS lors des alarmes, à partir du troisième mot de passe erroné, pendant le suivi par leurre et pour le SMS d’urgence. Enregistrée avec l’incident concerné.</p></div>
+      <div class="item"><h4>Audio comme preuve</h4><p>Seulement si vous l’activez : un clip de 15 secondes lors d’une alarme et, après une panique vocale, les 5 secondes précédant le déclenchement.</p></div>
+      <div class="item"><h4>Configuration de Voice Guard</h4><p>Vos 10 échantillons enregistrés de votre phrase secrète et ce que Voice Guard en a appris, chiffrés avec une clé qui ne quitte jamais le téléphone. Votre phrase n’est jamais enregistrée sous forme de texte.</p></div>
+      <div class="item"><h4>Fiches d’incident</h4><p>Heure, cause (mouvement, sabotage, panique vocale, mot de passe erroné, leurre), score de mouvement, profil utilisé, nombre de tentatives erronées, score vocal, votre marque de fausse alarme, position et liens vers les photos et l’audio.</p></div>
+      <div class="item"><h4>Mots de passe et déverrouillage</h4><p>Vos mots de passe principal et leurre, conservés uniquement sous forme de hachages bcrypt irréversibles, et le compteur de tentatives erronées. L’empreinte est vérifiée par Android : l’application sait seulement si la vérification a réussi et ne reçoit jamais de données d’empreinte.</p></div>
+      <div class="item"><h4>Réglages</h4><p>Vos préférences et horaires, le numéro de votre contact d’urgence et, si vous connectez Drive, l’adresse e-mail du compte Google connecté (pour afficher le compte associé).</p></div>
+      <div class="item"><h4>Données de soutien</h4><p>Le thème choisi, le total de vos pourboires, votre grade sur la Route d’habilitation, le nombre de pourboires et les identifiants d’achat Google Play, afin que chaque pourboire ne compte qu’une fois.</p></div>
+    </div>
+  </section>
+
+  <section class="s" id="fr-4">
+    <h2 class="h"><span class="n">04 //</span>Quand des données quittent le téléphone</h2>
+    <p>Uniquement dans les situations ci-dessous. Aucune ne m’envoie quoi que ce soit.</p>
+
+    <h3 class="sub"><span class="n">4.1</span>Envoi des preuves sur Google Drive (facultatif)</h3>
+    <p>Si vous connectez Google Drive dans les Réglages, l’application envoie les photos, les clips audio et un petit rapport de chaque incident dans un dossier nommé <b>« Byte-Trap Protocol Evidence »</b> de <b>votre propre</b> Google Drive, pour que les preuves survivent même si le téléphone est emporté. Le rapport contient l’heure, la cause, la position GPS, le score de mouvement, le nom du profil, le nombre de tentatives erronées, l’utilisation éventuelle du leurre, le fabricant et le modèle de votre téléphone et, pour une panique vocale, le score vocal et le mode.</p>
+    <p>L’application demande trois autorisations à Google : <code>drive.file</code>, qui lui permet seulement de voir et gérer les fichiers qu’elle a elle-même créés (pas le reste de votre Drive), et <code>openid</code> + <code>email</code>, uniquement pour afficher le compte connecté. Les jetons de connexion sont conservés chiffrés sur votre téléphone. Je ne les reçois jamais et je n’ai aucun accès à votre Drive. Vous pouvez vous déconnecter à tout moment dans les Réglages, ce qui révoque l’accès de l’application ; les fichiers déjà envoyés restent dans votre Drive jusqu’à ce que vous les supprimiez. Votre Drive est régi par les <a href="https://policies.google.com/privacy?hl=fr" rel="noopener">Règles de confidentialité de Google</a>.</p>
+
+    <h3 class="sub"><span class="n">4.2</span>SMS d’urgence (facultatif ; pas dans toutes les éditions)</h3>
+    <p>Si vous ajoutez un contact d’urgence, l’application envoie un SMS à ce numéro depuis votre propre carte SIM quand une alarme se déclenche : l’heure, vos coordonnées GPS et un lien Google Maps, répété toutes les 3 minutes tant que dure l’alarme. Pendant le suivi par leurre, elle envoie le même type de message en silence toutes les 3 minutes. Un message de test n’est envoyé que si vous le demandez dans les Réglages. Les messages passent par votre opérateur, à vos tarifs habituels. Les SMS ne sont pas chiffrés : votre opérateur et le destinataire peuvent les lire.</p>
+
+    <h3 class="sub"><span class="n">4.3</span>Pourboires via Google Play (facultatif)</h3>
+    <p>Les pourboires sont entièrement traités par le système de paiement de Google Play. Google gère vos données de paiement selon ses propres conditions et règles de confidentialité ; l’application ne reçoit qu’une confirmation de l’achat. En tant que vendeur, je reçois de Google des données de transaction limitées, comme un numéro de commande, la date, le produit, le prix et le pays, mais jamais les données de votre carte ou de votre banque.</p>
+
+    <h3 class="sub"><span class="n">4.4</span>Sauvegarde Android</h3>
+    <p>Si la sauvegarde Android est activée, Google sauvegarde une petite partie de l’application : votre langue, votre thème, votre progression sur la Route d’habilitation (avec les identifiants d’achat) et l’interrupteur des sons du pot à pourboires. Exclus volontairement : mots de passe, réglages, numéro d’urgence, incidents, photos, audio, positions, connexion Drive et toutes les données vocales. Les sauvegardes sont gérées par Google et peuvent être désactivées dans les réglages du téléphone.</p>
+
+    <h3 class="sub"><span class="n">4.5</span>Services de localisation</h3>
+    <p>Pour connaître votre position, l’application utilise les services de localisation d’Android fournis par les services Google Play. La façon dont Google traite les données de localisation sur votre appareil dépend des réglages de l’appareil et des Règles de confidentialité de Google.</p>
+
+    <h3 class="sub"><span class="n">4.6</span>Ce que vous partagez vous-même</h3>
+    <p>Si vous partagez un rapport depuis le journal des incidents, ouvrez un lien de carte ou m’écrivez pour obtenir de l’aide, l’information va là où vous l’envoyez, par l’application de votre choix.</p>
+
+    <h3 class="sub"><span class="n">4.7</span>Statistiques de plantage</h3>
+    <p>L’application ne contient aucun code de statistiques ni de rapport de plantage. Si vous avez autorisé Android à partager des données d’utilisation et de diagnostic avec Google, Google peut me fournir des statistiques anonymes de plantages et de performances via Google Play Console.</p>
+  </section>
+
+  <section class="s" id="fr-5">
+    <h2 class="h"><span class="n">05 //</span>Caméra, micro et position</h2>
+    <p><b>Caméra.</b> Utilisée uniquement pour photographier la personne qui manipule le téléphone lors des événements de la section 03. La capture est silencieuse. Pas de vidéo et aucune utilisation de la caméra tant que le piège est simplement armé.</p>
+    <p><b>Micro.</b> Utilisé pour l’audio facultatif comme preuve et pour Voice Guard. Une fois activé, Voice Guard continue d’écouter en arrière-plan, même quand l’application est fermée ou l’écran éteint, jusqu’à ce que vous le désactiviez. Une notification reste affichée pendant tout ce temps et Android allume son indicateur de micro. Le son est analysé en mémoire sur le téléphone puis effacé : rien n’est enregistré, conservé ni envoyé pendant l’écoute. Ce n’est que si l’audio comme preuve est activé que les 5 secondes précédant un déclenchement et un clip de 15 secondes sont gardés, comme preuve de l’incident.</p>
+    <p><b>Position.</b> Utilisée uniquement aux moments listés en section 03. Elle peut être lue écran éteint, mais seulement pendant qu’une tâche de protection active tourne avec sa notification permanente. L’application ne demande pas l’autorisation séparée d’Android « toujours autoriser » pour la position et ne vous suit pas au quotidien.</p>
+    <div class="warn"><b>Discrète par conception.</b> Les photos, l’audio et la position sont capturés en silence, et pendant le suivi par leurre la notification exigée par Android indique seulement que le piège est désarmé et reste masquée sur l’écran de verrouillage. Ces fonctions existent pour récupérer un téléphone volé. Utilisez-les uniquement sur un téléphone qui vous appartient ou que vous êtes autorisé à protéger, respectez les lois sur l’enregistrement des personnes de votre pays et prévenez votre contact d’urgence qu’il peut recevoir des messages d’alerte.</div>
+  </section>
+
+  <section class="s" id="fr-6">
+    <h2 class="h"><span class="n">06 //</span>Autorisations et leur rôle</h2>
+    <p>Vous pouvez refuser ou retirer n’importe quelle autorisation dans les réglages d’Android. Seules les fonctions qui en ont besoin cessent de fonctionner ; le reste continue.</p>
+    <div class="perm">
+      <div><b>Caméra</b><span>Photos de la personne qui manipule le téléphone lors des alarmes, des mots de passe erronés et de l’usage du leurre.</span></div>
+      <div><b>Position (précise et approximative)</b><span>Position dans les incidents, le suivi par leurre et le SMS d’urgence.</span></div>
+      <div><b>Micro</b><span>Audio facultatif comme preuve et écoute locale de Voice Guard.</span></div>
+      <div><b>Envoyer des SMS</b><span>Alertes d’urgence au contact choisi (uniquement dans les éditions avec SMS). L’application ne lit jamais vos messages.</span></div>
+      <div><b>Notifications</b><span>Affiche l’état de la protection et vous alerte.</span></div>
+      <div><b>Alertes plein écran</b><span>Affiche le compte à rebours et l’alarme par-dessus l’écran de verrouillage.</span></div>
+      <div><b>Superposition aux autres applis</b><span>Fait passer l’écran d’alarme au premier plan pendant que vous êtes dans une autre application.</span></div>
+      <div><b>Alarmes et rappels</b><span>Minuteurs précis pour l’armement programmé et le veilleur qui maintient la protection.</span></div>
+      <div><b>Ignorer l’optimisation de la batterie</b><span>Empêche Android d’arrêter la protection en silence pendant la nuit.</span></div>
+      <div><b>Accès à Ne pas déranger</b><span>Permet à la sirène de sonner quand Ne pas déranger la rendrait muette.</span></div>
+      <div><b>Administrateur de l’appareil</b><span>Uniquement pour verrouiller l’écran quand le piège se déclenche. Il ne peut ni lire vos données, ni changer votre code, ni effacer le téléphone.</span></div>
+      <div><b>Empreinte / biométrie</b><span>Permet de désarmer avec votre empreinte. Android fait la vérification ; l’application ne voit jamais de données d’empreinte.</span></div>
+      <div><b>Lancement au démarrage</b><span>Rétablit la protection après un redémarrage du téléphone.</span></div>
+      <div><b>Services de premier plan</b><span>Font tourner le piège, Voice Guard et la capture de preuves, toujours avec une notification visible.</span></div>
+      <div><b>Capteurs de mouvement haute fréquence</b><span>Détection de mouvement précise.</span></div>
+      <div><b>Vibreur, maintien éveillé</b><span>Vibration de l’alarme et minutage fiable.</span></div>
+      <div><b>Internet</b><span>Uniquement pour les envois vers votre Google Drive et les pourboires Google Play.</span></div>
+      <div><b>Facturation Google Play</b><span>Pourboires facultatifs, traités par Google Play.</span></div>
+    </div>
+  </section>
+
+  <section class="s" id="fr-7">
+    <h2 class="h"><span class="n">07 //</span>Ce que l’application ne fait jamais</h2>
+    <ul class="never">
+      <li>Afficher des publicités ou utiliser des identifiants publicitaires</li>
+      <li>Intégrer des statistiques, de la télémétrie ou des SDK de suivi</li>
+      <li>Vendre, louer ou partager vos données personnelles</li>
+      <li>Vous profiler ou prendre des décisions automatisées vous concernant</li>
+      <li>Créer un compte chez moi ou envoyer des données à mes serveurs</li>
+      <li>Lire vos contacts, messages, journal d’appels, fichiers ou galerie</li>
+    </ul>
+  </section>
+
+  <section class="s" id="fr-8">
+    <h2 class="h"><span class="n">08 //</span>Durée de conservation</h2>
+    <p>Sur votre téléphone, les données restent jusqu’à ce que vous les supprimiez : un incident à la fois ou tous d’un coup dans le journal des incidents, vos données vocales dans les réglages de Voice Guard, ou tout avec « Effacer toutes les données » dans les Réglages. La désinstallation de l’application efface tout du téléphone.</p>
+    <p>Les copies envoyées sur votre Drive y restent jusqu’à ce que vous les supprimiez. Les SMS restent sur le téléphone de votre contact. Les sauvegardes suivent les règles de Google. Les e-mails d’assistance ne sont gardés que le temps nécessaire pour vous aider.</p>
+  </section>
+
+  <section class="s" id="fr-9">
+    <h2 class="h"><span class="n">09 //</span>Sécurité</h2>
+    <ul>
+      <li>Tout est conservé dans le stockage privé de l’application.</li>
+      <li>Les mots de passe ne sont conservés que sous forme de hachages bcrypt ; l’attente augmente après chaque tentative erronée.</li>
+      <li>Les données vocales et le jeton Drive sont chiffrés avec des clés conservées dans l’Android Keystore.</li>
+      <li>Tout le trafic réseau va vers Google par des connexions HTTPS chiffrées.</li>
+    </ul>
+    <p>Aucun système n’est parfaitement sûr, mais l’application est conçue pour qu’il n’y ait rien sur un serveur à moi qui puisse fuiter.</p>
+  </section>
+
+  <section class="s" id="fr-10">
+    <h2 class="h"><span class="n">10 //</span>Vos droits et vos choix</h2>
+    <p>Vous contrôlez vos données directement dans l’application (sections 06 et 08). Comme je ne les détiens pas, je ne peux ni les consulter, ni les exporter, ni les supprimer pour vous, mais vous pouvez le faire à tout moment.</p>
+    <p>Selon votre lieu de résidence (par exemple au titre du RGPD dans l’UE et au Royaume-Uni, de la LGPD au Brésil ou du CCPA/CPRA en Californie), vous avez le droit d’accéder à vos données personnelles, de les rectifier, de les effacer et de les porter, de vous opposer au traitement et de retirer votre consentement. Ces droits s’appliquent pleinement à ce que je détiens réellement, c’est-à-dire en pratique uniquement les e-mails que vous m’envoyez. Je ne vends ni ne partage d’informations personnelles au sens du CCPA.</p>
+    <p>Le traitement sur votre téléphone a lieu à votre demande, pour fournir les fonctions que vous activez. La réponse à vos e-mails repose sur mon intérêt légitime à vous assister. Vous pouvez aussi introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL).</p>
+  </section>
+
+  <section class="s" id="fr-11">
+    <h2 class="h"><span class="n">11 //</span>Enfants</h2>
+    <p>L’application s’adresse aux propriétaires de téléphones et ne vise pas les enfants de moins de 13 ans. Je ne collecte pas sciemment de données personnelles d’enfants ; comme l’application ne m’envoie rien, aucune donnée de ce type ne me parvient.</p>
+  </section>
+
+  <section class="s" id="fr-12">
+    <h2 class="h"><span class="n">12 //</span>Transferts internationaux</h2>
+    <p>Je ne conserve rien. Les données que vous choisissez d’envoyer vont à Google (Drive, sauvegarde, Google Play) et à votre opérateur mobile, qui peuvent les traiter dans d’autres pays avec leurs propres garanties.</p>
+  </section>
+
+  <section class="s" id="fr-13">
+    <h2 class="h"><span class="n">13 //</span>Déclaration sur les API Google</h2>
+    <p>L’utilisation par Byte-Trap Protocol des informations reçues des API Google, et leur transfert vers toute autre application, respecteront le <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Règlement sur les données utilisateur des services d’API Google</a> (Google API Services User Data Policy), y compris les exigences d’utilisation limitée.</p>
+    <p>Les données utilisateur Google servent uniquement à envoyer vos preuves sur votre propre Drive et à afficher le compte connecté. Elles ne sont jamais utilisées pour la publicité, jamais transférées à qui que ce soit et jamais lues par des personnes.</p>
+  </section>
+
+  <section class="s" id="fr-14">
+    <h2 class="h"><span class="n">14 //</span>Modifications de cette politique</h2>
+    <p>Si cette politique change, la date en haut de page change aussi. Les changements importants seront également signalés dans les notes de mise à jour de l’application sur Google Play. Les versions précédentes restent visibles dans l’historique public de cette page.</p>
+  </section>
+
+  <section class="s" id="fr-15">
+    <h2 class="h"><span class="n">15 //</span>Contact</h2>
+    <p>Des questions, demandes ou inquiétudes sur la confidentialité ? Je lis chaque message.</p>
+    <div class="contact"><a class="btn" href="mailto:pepe.lando01@gmail.com"><svg><use href="#i-mail"/></svg>pepe.lando01@gmail.com</a><span>Pepe Lando, développeur de Byte-Trap Protocol</span></div>
+  </section>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 Pepe Lando · Byte-Trap Protocol · <a href="mailto:pepe.lando01@gmail.com">pepe.lando01@gmail.com</a></p>
+  <p data-foot="en">This page uses no cookies, no trackers and nothing loaded from other sites. It is hosted on GitHub Pages, which may keep basic technical logs (such as IP addresses) under GitHub’s own privacy statement.</p>
+  <p data-foot="es" hidden>Esta página no usa cookies, ni rastreadores, ni nada cargado de otros sitios. Está alojada en GitHub Pages, que puede guardar registros técnicos básicos (como direcciones IP) según su propia declaración de privacidad.</p>
+  <p data-foot="pt" hidden>Esta página não usa cookies, nem rastreadores, nem nada carregado de outros sites. Ela é hospedada no GitHub Pages, que pode manter registros técnicos básicos (como endereços IP) conforme a própria declaração de privacidade do GitHub.</p>
+  <p data-foot="fr" hidden>Cette page n’utilise ni cookies, ni traceurs, ni contenu chargé depuis d’autres sites. Elle est hébergée sur GitHub Pages, qui peut conserver des journaux techniques de base (comme les adresses IP) selon sa propre déclaration de confidentialité.</p>
+</footer>
+
+<a class="totop" href="#content" aria-label="Back to top"><svg><use href="#i-up"/></svg></a>
+
+<script>
+(function () {
+  var LANGS = ['en', 'es', 'pt', 'fr'];
+  var HTML_LANG = { en: 'en', es: 'es', pt: 'pt-BR', fr: 'fr' };
+  var TITLES = {
+    en: 'Privacy Policy · Byte-Trap Protocol',
+    es: 'Política de privacidad · Byte-Trap Protocol',
+    pt: 'Política de privacidade · Byte-Trap Protocol',
+    fr: 'Politique de confidentialité · Byte-Trap Protocol'
+  };
+  var TOP = { en: 'Back to top', es: 'Volver arriba', pt: 'Voltar ao topo', fr: 'Haut de page' };
+  document.documentElement.classList.add('js');
+
+  function fromHash() {
+    var h = location.hash.replace('#', '');
+    for (var i = 0; i < LANGS.length; i++) {
+      if (h === LANGS[i] || h.indexOf(LANGS[i] + '-') === 0) return LANGS[i];
+    }
+    return null;
+  }
+  function fromBrowser() {
+    var list = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var code = String(list[i]).toLowerCase().slice(0, 2);
+      if (LANGS.indexOf(code) !== -1) return code;
+    }
+    return 'en';
+  }
+  function show(lang) {
+    LANGS.forEach(function (l) {
+      document.getElementById(l).hidden = l !== lang;
+      var foot = document.querySelector('[data-foot="' + l + '"]');
+      if (foot) foot.hidden = l !== lang;
+    });
+    document.querySelectorAll('.langs a').forEach(function (a) {
+      a.setAttribute('aria-current', a.getAttribute('data-l') === lang ? 'true' : 'false');
+    });
+    document.documentElement.lang = HTML_LANG[lang];
+    document.title = TITLES[lang];
+    document.querySelector('.totop').setAttribute('aria-label', TOP[lang]);
+  }
+
+  var current = fromHash() || fromBrowser();
+  show(current);
+  var h = location.hash.replace('#', '');
+  if (h === current) {
+    setTimeout(function () { window.scrollTo(0, 0); }, 0);
+  } else if (h) {
+    var target = document.getElementById(h);
+    if (target) setTimeout(function () { target.scrollIntoView(); }, 0);
+  }
+
+  document.querySelectorAll('.langs a').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var l = a.getAttribute('data-l');
+      history.replaceState(null, '', '#' + l);
+      show(l);
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener('hashchange', function () {
+    var l = fromHash();
+    if (l) show(l);
+  });
+
+  var btn = document.querySelector('.totop');
+  window.addEventListener('scroll', function () {
+    btn.classList.toggle('show', window.scrollY > 700);
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
